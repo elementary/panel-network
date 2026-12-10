@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-19 14:49+0000\n"
+"POT-Creation-Date: 2026-12-10 19:21+0000\n"
 "PO-Revision-Date: 2025-08-22 15:58+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -31,57 +31,63 @@ msgstr "連接至無線網路或管理 VPN"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/network.metainfo.xml.in:36 data/network.metainfo.xml.in:49
-#: data/network.metainfo.xml.in:63 data/network.metainfo.xml.in:90
-#: data/network.metainfo.xml.in:104 data/network.metainfo.xml.in:117
-msgid "Improvements:"
-msgstr "改善項目："
+#: data/network.metainfo.xml.in:36
+#, fuzzy
+#| msgid "Minor updates"
+msgid "Minor updates:"
+msgstr "小型更新"
 
-#: data/network.metainfo.xml.in:38 data/network.metainfo.xml.in:53
-#: data/network.metainfo.xml.in:66 data/network.metainfo.xml.in:83
-#: data/network.metainfo.xml.in:93 data/network.metainfo.xml.in:106
-#: data/network.metainfo.xml.in:121
+#: data/network.metainfo.xml.in:38 data/network.metainfo.xml.in:47
+#: data/network.metainfo.xml.in:62 data/network.metainfo.xml.in:75
+#: data/network.metainfo.xml.in:92 data/network.metainfo.xml.in:102
+#: data/network.metainfo.xml.in:115 data/network.metainfo.xml.in:130
 msgid "Updated translations"
 msgstr "翻譯更新"
 
-#: data/network.metainfo.xml.in:51
+#: data/network.metainfo.xml.in:45 data/network.metainfo.xml.in:58
+#: data/network.metainfo.xml.in:72 data/network.metainfo.xml.in:99
+#: data/network.metainfo.xml.in:113 data/network.metainfo.xml.in:126
+msgid "Improvements:"
+msgstr "改善項目："
+
+#: data/network.metainfo.xml.in:60
 msgid ""
 "Airplane mode disables networking radios, not bluetooth or wired networks"
 msgstr "讓飛航模式只停用無線網路，而不停用藍牙或有線網路"
 
-#: data/network.metainfo.xml.in:52
+#: data/network.metainfo.xml.in:61
 msgid "Jump to settings by middle-clicking on toggles"
 msgstr "中鍵點擊開關來前往設定"
 
-#: data/network.metainfo.xml.in:65
+#: data/network.metainfo.xml.in:74
 msgid "Show Cellular Modems as Toggles"
 msgstr "用切換按鈕來顯示行動數據機"
 
-#: data/network.metainfo.xml.in:76
+#: data/network.metainfo.xml.in:85
 msgid "New features"
 msgstr "新功能"
 
-#: data/network.metainfo.xml.in:78
+#: data/network.metainfo.xml.in:87
 msgid "WireGuard support"
 msgstr "WireGuard 支援"
 
-#: data/network.metainfo.xml.in:79
+#: data/network.metainfo.xml.in:88
 msgid "OWE support"
 msgstr "OWE 支援"
 
-#: data/network.metainfo.xml.in:81
+#: data/network.metainfo.xml.in:90
 msgid "Minor updates"
 msgstr "小型更新"
 
-#: data/network.metainfo.xml.in:92
+#: data/network.metainfo.xml.in:101
 msgid "Show cellular devices as compact circle buttons"
 msgstr "用簡潔的圓形按鈕來顯示行動裝置"
 
-#: data/network.metainfo.xml.in:119
+#: data/network.metainfo.xml.in:128
 msgid "Show Airplane Mode and wired devices as compact circle buttons"
 msgstr "用簡潔的圓形按鈕來顯示飛航模式與有線裝置"
 
-#: data/network.metainfo.xml.in:120
+#: data/network.metainfo.xml.in:129
 msgid ""
 "Show VPN connections as circle buttons and allow connecting multiple at once"
 msgstr "用圓形按鈕來顯示 VPN 連線，並允許同時連接多個 VPN"
