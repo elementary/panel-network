@@ -20,6 +20,6 @@ Homepage: https://github.com/elementary/panel-network
 Package: io.elementary.panel.network
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
-Enhances: wingpanel
+Enhances: io.elementary.wingpanel
 Description: WingPanel Network Indicator
  Connect to wireless networks and manage VPNs
