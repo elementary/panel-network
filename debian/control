@@ -22,4 +22,4 @@ Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Enhances: wingpanel
 Description: WingPanel Network Indicator
- WingPanel Network Indicator
+ Connect to wireless networks and manage VPNs
